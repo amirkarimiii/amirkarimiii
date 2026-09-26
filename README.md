@@ -1,35 +1,38 @@
-## Hi, I’m Amir 👋
+# Amirhosein Karimkhani
 
-**Frontend Developer** focused on building **high-performance, scalable web applications** with **Next.js**.
+<div style="font-size: large">Full-stack engineer </div>
 
-I work primarily with **React (App Router & Server Components)** and **TypeScript**, with a strong emphasis on **clean architecture**, **performance optimization**, and writing code that scales well within teams.
+I build production systems with an emphasis on **architecture, maintainability, security, and pragmatic trade-offs**. I care less about collecting technologies and more about understanding why a particular solution is appropriate.
 
-I’m open to **full-time remote opportunities**, where I can contribute to impactful products, adapt quickly to team needs, and continue growing as an engineer.
+## Core
+
+**Frontend**
+React · Next.js · TypeScript · Zustand · React Hook Form · Tailwind · MUI
+
+**Backend**
+NestJS · REST · JWT · RBAC · WebSockets · BullMQ
+
+**Data & Infrastructure**
+PostgreSQL · Redis · Docker · Cloud/VPS · Vercel · Cloudflare
+
+**Architecture**
+Modular Monoliths · Layered Architecture · Event-Driven Systems · Microservices · Distributed Systems
+
+**Engineering**
+API Design · Security · Performance · Testing · Observability · CI/CD
+
+## How I Work
+
+* Make architecture decisions based on requirements and constraints, not trends.
+* Document non-trivial decisions and their trade-offs.
+* Prefer simple systems until complexity is justified.
+* Treat security, failure handling, and maintainability as first-class concerns.
+* Continuously deepen fundamentals rather than chasing new tools.
+
+## Currently Deepening
+
+Database Internals · Distributed Systems · CI/CD · System Design · Advanced TypeScript
 
 ---
 
-### 🧠 Technical Focus
-- **Next.js & React** — App Router, Server Components, Server Actions
-- **TypeScript** — strict mode, type-safe APIs
-- **UI & Styling** — Tailwind CSS, accessible and maintainable UI systems
-- **State & Data** — TanStack Query, Zustand, schema-driven validation
-- **Performance** — Suspense, lazy loading, image & font optimization
-- **Engineering Practices** — clean code, scalable architecture, thoughtful abstractions
-
-> I care deeply about performance, maintainability, and keeping complexity intentional — not accidental.
-
----
-
-### 📌 Projects
-You’ll find a small number of **carefully curated repositories** here.  
-Each public project represents clean, production-minded code rather than experiments or learning drafts.
-
-👉 Check out my work here:  
-🔗 https://github.com/amirkarimiii
-
----
-
-### 📫 Get in touch
-- **Email:** amir.kk1999@gmail.com  
-- **GitHub:** https://github.com/amirkarimiii
-
+[GitHub](https://github.com/amirkarimiii) · [LinkedIn](https://www.linkedin.com/in/amirhosein-karimkhani/) · [amir.kk1999@gmail.com](mailto:amir.kk1999@gmail.com)
